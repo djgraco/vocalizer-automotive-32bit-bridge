@@ -38,13 +38,33 @@ od informácií o jazyku poskytovaných dokumentom alebo aplikáciou.
 
 ## Riešenie problémov
 
-### Syntetizér nie je dostupný alebo nehovorí
+### Chyba hlasového výstupu
 
-Overte, či sú hlasové doplnky Vocalizer Automotive nainštalované a zapnuté
-a či je licencia platná. Po zmene hlasov alebo licencie reštartujte NVDA.
-V zozname syntetizérov hľadajte názov **Nuance Vocalizer 5.5**.
+NVDA môže zobraziť nasledujúce hlásenie:
 
-Ak reč stále nepočuť, skontrolujte hlasitosť a výstupné zariadenie vybrané v NVDA.
+- **Nie je možné spustiť hlasový výstup "vocalizerAutomotive".**
+
+V chybovom dialógu NVDA používa interný názov ovládača. V zozname syntetizérov
+naďalej vyberajte **Nuance Vocalizer 5.5**.
+
+Táto chyba sa môže vyskytnúť, ak nie je nainštalovaný žiadny hlas alebo
+licencia nebola importovaná či je neplatná. Skontrolujte:
+
+1. Či je nainštalovaný a zapnutý aspoň jeden hlasový doplnok Vocalizer Automotive.
+   Samotný ovládač neobsahuje hlasy.
+2. Či ste importovali svoju platnú licenciu. V prípade potreby v ponuke NVDA
+   použite **Vocalizer Automotive > Zadať licenciu** a vyberte svoj súbor.
+
+Po doplnení hlasu alebo licencie reštartujte NVDA a znova vyberte
+**Nuance Vocalizer 5.5**. Ak chyba pretrváva, pri jej hlásení priložte presné
+znenie hlásenia a príslušné záznamy z logu NVDA.
+
+### Syntetizér sa načíta, ale nehovorí
+
+Ak NVDA prijme výber syntetizéra bez chybového dialógu, ale reč nepočuť,
+skontrolujte hlasitosť NVDA, hlasitosť a stlmenie v mixéri hlasitosti Windows
+a výstupné zariadenie vybrané v nastaveniach NVDA. Overte aj to, či sú
+slúchadlá alebo reproduktory pripojené k správnemu výstupu.
 
 ### Hlas sa nemení spolu s jazykom
 
