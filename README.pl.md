@@ -27,6 +27,18 @@ natywną obsługę licencji i komunikaty licencyjne.
 - Dla aktualnych 64-bitowych wersji NVDA należy użyć gałęzi `main` lub
   `brokered-audio`
 
+## Instalacja
+
+1. Zainstaluj zbudowany lub pobrany pakiet `.nvda-addon` dla tej gałęzi
+   oraz własne zgodne dodatki z głosami Vocalizer Automotive.
+2. W menu NVDA otwórz **Vocalizer Automotive > Wprowadź licencję** i w razie
+   potrzeby zaimportuj swój plik licencji.
+3. Uruchom ponownie NVDA, otwórz okno wyboru syntezatora skrótem
+   **NVDA+Control+S** i wybierz **Nuance Vocalizer 5.5**.
+
+Ten pakiet jest przeznaczony wyłącznie dla 32-bitowego NVDA.
+Ustawienia głosu i języków opisuje [instrukcja obsługi](addon/doc/pl/readme.md).
+
 ## Zmiany względem Vocalizer Automotive 2.1.6
 
 Silnik syntezy ani normalne zachowanie sterownika Vocalizer nie zostały

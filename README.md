@@ -26,6 +26,18 @@ native license handling and messages.
 - Does not contain the 32-bit bridge for 64-bit NVDA
 - For current 64-bit NVDA, use the `main` or `brokered-audio` branch instead
 
+## Installation
+
+1. Install the built or downloaded `.nvda-addon` package for this branch
+   and your own compatible Vocalizer Automotive voice add-ons.
+2. In the NVDA menu, open **VocalizerAutomotive > Enter License** and import
+   your license file if needed.
+3. Restart NVDA, open **Select Synthesizer** with **NVDA+Control+S**, and
+   select **Nuance Vocalizer 5.5**.
+
+This build is for 32-bit NVDA only.
+See the [user guide](addon/doc/en/readme.md) for voice and language settings.
+
 ## Changes from Vocalizer Automotive 2.1.6
 
 The synthesis engine and normal Vocalizer driver behavior have not been

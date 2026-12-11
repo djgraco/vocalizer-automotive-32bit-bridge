@@ -27,6 +27,18 @@ natívnej práce s licenciou a licenčných hlásení.
 - Pre aktuálne 64-bitové verzie NVDA použite vetvu `main` alebo
   `brokered-audio`
 
+## Inštalácia
+
+1. Nainštalujte zostavený alebo stiahnutý balík `.nvda-addon` pre túto vetvu
+   a vlastné kompatibilné hlasové doplnky Vocalizer Automotive.
+2. V ponuke NVDA otvorte **Vocalizer Automotive > Zadať licenciu** a v prípade
+   potreby importujte svoj licenčný súbor.
+3. Reštartujte NVDA, otvorte dialóg výberu syntetizéra skratkou
+   **NVDA+Control+S** a vyberte **Nuance Vocalizer 5.5**.
+
+Tento balík je určený iba pre 32-bitové NVDA.
+Nastavenia hlasu a jazykov opisuje [používateľská príručka](addon/doc/sk/readme.md).
+
 ## Zmeny oproti Vocalizer Automotive 2.1.6
 
 Syntetizačný engine ani bežné správanie ovládača Vocalizer neboli

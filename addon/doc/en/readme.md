@@ -1,70 +1,58 @@
-# Vocalizer Automotive 2.1.6 – NVDA 2025 compatibility branch
+# Vocalizer Automotive 5.5
 
-This branch preserves the original native 32-bit Vocalizer Automotive 5.5
-driver released by Tiflotecnia as version 2.1.6, with a small compatibility
-fix for NVDA 2025.x.
+Vocalizer Automotive provides Nuance Vocalizer voices in NVDA.
 
-It is intentionally separate from the 32-bit bridge development in the
-`main` and `brokered-audio` branches.
+## Selecting the synthesizer and voice
 
-## Installation
+1. Open NVDA's Select Synthesizer dialog with **NVDA+Control+S**.
+2. Select **Nuance Vocalizer 5.5** and choose **OK**.
+3. Open the **Voice** category in NVDA Settings to choose a voice and variant
+   and adjust speech rate, pitch and volume.
 
-Install the built or downloaded `.nvda-addon` package, then install your own compatible voice add-ons. Use the Vocalizer Automotive menu in NVDA to import your license if needed. Restart NVDA and select the native `vocalizerAutomotive` synthesizer. This branch has no `vocalizerAutomotive32` bridge.
-
-## Purpose
-
-Vocalizer Automotive is a native 32-bit synthesizer. This branch is intended
-for users who still run a 32-bit version of NVDA and want to retain the
-original driver behavior without using the compatibility bridge required by
-64-bit NVDA.
-
-This includes the original Automotive integration and behavior, including its
-native license handling and messages.
-
-## Compatibility
-
-- Native 32-bit NVDA only
-- Intended for NVDA 2025.x
-- Does not contain the 32-bit bridge for 64-bit NVDA
-- For current 64-bit NVDA, use the `main` or `brokered-audio` branch instead
-
-## Changes from Vocalizer Automotive 2.1.6
-
-The synthesis engine and normal Vocalizer driver behavior have not been
-redesigned.
-
-The main compatibility fix changes audio output device detection:
-
-- NVDA 2025.1 and later: reads `audio.outputDevice`
-- Older NVDA versions: falls back to the legacy `speech.outputDevice`
-- If neither configuration value is available, the default audio device is
-  used
-
-The package also contains the maintained Polish and Slovak translations and
-the intended localization updates included in this archived branch.
-
-The modified `_vocalizer.py` file carries an explicit modification notice
-identifying DJ Graco as the author of the 2025 compatibility fix.
-
-## Important
-
-This is not an official Tiflotecnia release. It is a preservation and
-compatibility update based on the final Tiflotecnia 2.1.6 driver.
-
-A valid Vocalizer Automotive license and compatible voice add-ons are still
-required. User-specific license files and separate voice packages are not
-provided by this repository.
-
-The original Vocalizer Automotive project is no longer officially maintained
-or supported by Tiflotecnia.
-
-## Other branches
-
-- `main` – Vocalizer Automotive 2.1.8 Classic bridge
-- `brokered-audio` – experimental brokered-audio version for modern 64-bit NVDA
-- `legacy-2.1.6-2025` – native 32-bit 2.1.6 compatibility version for NVDA 2025.x
+This version of the add-on is intended for 32-bit NVDA 2025.x.
 
 ## License
 
-The NVDA driver source is distributed under the GNU General Public License
-as described in `addon/gpl.txt`.
+You need your own valid Vocalizer Automotive license to use the voices.
+
+To enter a license, open **VocalizerAutomotive** in the NVDA menu and choose
+**Enter License**. Select your license file and restart NVDA after importing it.
+
+If a license is already present, the menu may offer **Remove License**
+instead of **Enter License**. This removes the license from this copy of NVDA.
+
+## Automatic language switching
+
+You can assign a voice to each language:
+
+1. Open **VocalizerAutomotive > Automatic Language Switching Settings**
+   in the NVDA menu.
+2. Select a language in **Locale Name**.
+3. Select the voice to use for that language in **Voice Name**.
+4. Repeat for other languages and choose **OK**.
+
+Only languages and voices installed in this copy of NVDA are available.
+Enable automatic language switching in NVDA's **Voice** settings. Voice
+switching depends on language information supplied by the document or application.
+
+## Troubleshooting
+
+### The synthesizer is missing or does not speak
+
+Check that your Vocalizer Automotive voice add-ons are installed and enabled
+and that your license is valid. Restart NVDA after changing voices or the
+license. Look for **Nuance Vocalizer 5.5** in the synthesizer list.
+
+If speech is still silent, check the volume and NVDA's selected output device.
+
+### The voice does not change with the language
+
+Check the voice assignment for that language and NVDA's automatic language
+switching setting. Make sure the document supplies language information
+and that you have the appropriate voice installed.
+
+### Reporting a problem
+
+Report problems with this version in the
+[project's issue tracker](https://github.com/djgraco/vocalizer-automotive-32bit-bridge/issues).
+Include the add-on and NVDA versions, the voice and the steps to reproduce the problem.
