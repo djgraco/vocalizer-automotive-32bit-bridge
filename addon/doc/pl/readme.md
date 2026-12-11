@@ -1,35 +1,70 @@
-# Sterownik Vocalizer Automotive 5.5
+# Vocalizer Automotive 5.5
 
-Ten dodatek dostosowuje starszy, 32-bitowy sterownik Nuance Vocalizer Automotive 5.5 do 32- i 64-bitowych wersji NVDA.
+Vocalizer Automotive udostępnia głosy Nuance Vocalizer w NVDA.
 
-W 32-bitowym NVDA oryginalny sterownik Automotive jest ładowany bezpośrednio. W 64-bitowym NVDA most uruchamia go w dedykowanym 32-bitowym hoście syntezatora. Sposób przekazywania dźwięku mowy zależy od zainstalowanego wariantu: standardowego albo brokered audio.
+## Wybór syntezatora i głosu
 
-## Instalacja
+1. Otwórz okno wyboru syntezatora skrótem **NVDA+Control+S**.
+2. Wybierz **Nuance Vocalizer 5.5** i zatwierdź przyciskiem **OK**.
+3. W ustawieniach NVDA otwórz kategorię **Głos**, aby wybrać głos i wariant
+   oraz dostosować szybkość, wysokość i głośność mowy.
 
-1. Zainstaluj dodatek.
-2. Zainstaluj osobno dodatki z głosami.
-3. Użyj menu **Menu NVDA > Vocalizer Automotive**, aby wprowadzić licencję i skonfigurować automatyczne przełączanie języka.
-4. Uruchom ponownie NVDA i wybierz `vocalizerAutomotive` w 32-bitowym NVDA albo `vocalizerAutomotive32` w 64-bitowym NVDA.
+Na liście syntezatorów widnieje ta sama nazwa w 32- i 64-bitowym NVDA.
+Ten wariant jest eksperymentalny i może mieć problemy z przerywaniem
+oraz kolejnością wypowiedzi.
 
-Plik licencji nie jest dołączony do pakietu i trzeba go zaimportować z własnej licencjonowanej kopii.
+## Licencja
 
-## Przetwarzanie dźwięku
+Do korzystania z głosów potrzebna jest własna ważna licencja Vocalizer Automotive.
 
-W 64-bitowym NVDA 2026.2 i nowszych wariant brokered audio przekazuje dźwięk mowy przez główny proces NVDA. W 32-bitowym NVDA Automotive korzysta z natywnej ścieżki bezpośredniej. Sonic Pitch pozostaje zgodny ze ścieżką brokered audio.
+Jeśli musisz wprowadzić licencję, w menu NVDA otwórz **Vocalizer Automotive**
+i wybierz **Wprowadź licencję**. Wskaż swój plik licencji i uruchom ponownie NVDA
+po zakończeniu importu.
 
-Ten wariant obsługuje natywne przyciszanie dźwięku NVDA. Skrót `Shift+NVDA+D` przełącza tryby przyciszania dźwięku dostępne w NVDA. Na 64-bitowej ścieżce brokered NVDA zarządza wybranym trybem i go zapisuje. Wariant standardowy nie korzysta z tej ścieżki.
-
-## Dostępne warianty
-
-- **Wariant standardowy:** używa klasycznego mostu zgodności w 64-bitowym NVDA 2026.1 i nowszych oraz natywnej ścieżki bezpośredniej w 32-bitowym NVDA.
-- **Wariant brokered audio:** przekazuje dźwięk mowy przez główny proces NVDA w 64-bitowym NVDA 2026.2 i nowszych oraz używa natywnej ścieżki bezpośredniej w 32-bitowym NVDA.
-
-Instaluj tylko jeden wariant naraz.
+Gdy licencja jest już obecna, w menu może być dostępna pozycja **Usuń licencję**
+zamiast **Wprowadź licencję**. Usuwa ona licencję z tej kopii NVDA.
 
 ## Automatyczne przełączanie języka
 
-Okno ustawień wykrywa zainstalowane głosy na podstawie ich metadanych `.hdr` i zapisuje wybrane przypisania w pliku `%APPDATA%\nvda\vocalizer.ini`.
+Ta funkcja pozwala przypisać głosy do języków:
 
-## Tłumaczenia
+1. W menu NVDA otwórz **Vocalizer Automotive > Ustawienia automatycznego
+   przełączania języka**.
+2. Wybierz język na liście **Nazwa języka**.
+3. Na liście **Nazwa głosu** wybierz głos, który ma czytać tekst w tym języku.
+4. Powtórz wybór dla pozostałych języków i zatwierdź przyciskiem **OK**.
 
-Interfejs dodatku zawiera lokalizacje `an`, `ar`, `da`, `de`, `el`, `es`, `fi`, `fr`, `gl`, `hr`, `hu`, `it`, `ja`, `ko`, `nb_NO`, `ne`, `nl`, `pl`, `pt_BR`, `pt_PT`, `ru`, `sk`, `sl`, `tr` i `zh_CN`. Dokumentacja HTML jest dostępna po angielsku, polsku i słowacku.
+Dostępne są języki i głosy zainstalowane w tej kopii NVDA. W ustawieniach
+**Głos** w NVDA włącz automatyczne przełączanie języka. Zmiana głosu zależy
+od informacji o języku przekazywanych przez czytany dokument lub aplikację.
+
+## Przyciszanie dźwięku i SonicPitch
+
+W 64-bitowym NVDA 2026.2 i nowszym możesz korzystać z przyciszania dźwięku
+innych aplikacji podczas mówienia NVDA. Skrót **NVDA+Shift+D** przełącza
+tryby przyciszania.
+
+W tym wariancie SonicPitch może zmieniać wysokość mowy w 64-bitowym NVDA.
+W 32-bitowym NVDA SonicPitch nie przetwarza mowy tego syntezatora.
+
+## Rozwiązywanie problemów
+
+### Syntezator nie jest dostępny lub nie mówi
+
+Sprawdź, czy dodatki z głosami Vocalizer Automotive są zainstalowane i włączone
+oraz czy licencja jest ważna. Po zmianie głosów lub licencji uruchom ponownie
+NVDA. Na liście syntezatorów szukaj nazwy **Nuance Vocalizer 5.5**.
+
+Jeśli nadal nie słychać mowy, sprawdź głośność i wybrane urządzenie wyjściowe NVDA.
+
+### Głos nie zmienia się wraz z językiem
+
+Sprawdź przypisanie głosu do danego języka oraz ustawienie automatycznego
+przełączania języka w NVDA. Upewnij się, że dokument przekazuje informację
+o języku tekstu i że masz zainstalowany odpowiedni głos.
+
+### Zgłaszanie problemu
+
+Problemy z tą wersją dodatku zgłaszaj w
+[repozytorium projektu](https://github.com/djgraco/vocalizer-automotive-32bit-bridge/issues).
+Podaj wersję dodatku i NVDA, używany głos oraz kroki pozwalające odtworzyć problem.

@@ -66,10 +66,9 @@ purposes. Most users should choose one of the three downloads above.
 
    `%APPDATA%\nvda\vocalizer_license.ini`
 
-5. Restart NVDA and select the driver matching your NVDA architecture:
-
-   - 32-bit NVDA: `vocalizerAutomotive`
-   - 64-bit NVDA: `vocalizerAutomotive32`
+5. Restart NVDA, open **Select Synthesizer** with **NVDA+Control+S**, and
+   select **Nuance Vocalizer 5.5**. The displayed name is the same on
+   32-bit and 64-bit NVDA.
 
 ## Audio Processing
 

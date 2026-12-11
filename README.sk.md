@@ -69,10 +69,9 @@ verzií.
 
    `%APPDATA%\nvda\vocalizer_license.ini`
 
-5. Reštartujte NVDA a vyberte ovládač podľa architektúry NVDA:
-
-   - 32-bitové NVDA: `vocalizerAutomotive`
-   - 64-bitové NVDA: `vocalizerAutomotive32`
+5. Reštartujte NVDA, otvorte dialóg výberu syntetizéra skratkou
+   **NVDA+Control+S** a vyberte **Nuance Vocalizer 5.5**. Zobrazený názov je
+   rovnaký v 32-bitovom aj 64-bitovom NVDA.
 
 ## Spracovanie zvuku
 
