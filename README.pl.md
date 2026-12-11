@@ -68,10 +68,9 @@ wersji.
 
    `%APPDATA%\nvda\vocalizer_license.ini`
 
-5. Uruchom ponownie NVDA i wybierz sterownik odpowiedni dla architektury NVDA:
-
-   - 32-bitowy NVDA: `vocalizerAutomotive`
-   - 64-bitowy NVDA: `vocalizerAutomotive32`
+5. Uruchom ponownie NVDA, otwórz okno wyboru syntezatora skrótem
+   **NVDA+Control+S** i wybierz **Nuance Vocalizer 5.5**. Nazwa na liście jest
+   taka sama w 32- i 64-bitowym NVDA.
 
 ## Przetwarzanie dźwięku
 
