@@ -41,13 +41,34 @@ SonicPitch does not process speech from this version of Vocalizer.
 
 ## Troubleshooting
 
-### The synthesizer is missing or does not speak
+### Synthesizer Error
 
-Check that your Vocalizer Automotive voice add-ons are installed and enabled
-and that your license is valid. Restart NVDA after changing voices or the
-license. Look for **Nuance Vocalizer 5.5** in the synthesizer list.
+NVDA may display the following message:
 
-If speech is still silent, check the volume and NVDA's selected output device.
+- **Could not load the vocalizerAutomotive synthesizer.**
+- **Could not load the vocalizerAutomotive32 synthesizer.**
+
+The error dialog uses the driver's internal name. In the synthesizer list,
+continue to select **Nuance Vocalizer 5.5**.
+
+This error can occur if no voice is installed, or if your license has not
+been imported or is invalid. Check:
+
+1. That at least one Vocalizer Automotive voice add-on is installed and
+   enabled. The driver itself does not include voices.
+2. That you have imported your own valid license. If needed, use
+   **Vocalizer Automotive > Enter License** in the NVDA menu and select your file.
+
+After adding the voice or license, restart NVDA and select
+**Nuance Vocalizer 5.5** again. If the error persists, include the exact message
+and relevant NVDA log entries when reporting it.
+
+### The synthesizer loads but does not speak
+
+If NVDA accepts the synthesizer selection without an error dialog but speech
+is silent, check NVDA's volume, the volume and mute controls in the Windows
+volume mixer, and the output device selected in NVDA Settings. Also check
+that your headphones or speakers are connected to the correct output.
 
 ### The voice does not change with the language
 

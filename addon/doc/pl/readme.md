@@ -42,13 +42,34 @@ SonicPitch nie przetwarza mowy w tej wersji Vocalizera.
 
 ## Rozwiązywanie problemów
 
-### Syntezator nie jest dostępny lub nie mówi
+### Błąd syntezatora
 
-Sprawdź, czy dodatki z głosami Vocalizer Automotive są zainstalowane i włączone
-oraz czy licencja jest ważna. Po zmianie głosów lub licencji uruchom ponownie
-NVDA. Na liście syntezatorów szukaj nazwy **Nuance Vocalizer 5.5**.
+NVDA może wyświetlić następujący komunikat:
 
-Jeśli nadal nie słychać mowy, sprawdź głośność i wybrane urządzenie wyjściowe NVDA.
+- **Nie można załadować syntezatora vocalizerAutomotive.**
+- **Nie można załadować syntezatora vocalizerAutomotive32.**
+
+W oknie błędu NVDA podaje wewnętrzną nazwę sterownika. Na liście syntezatorów
+nadal wybierasz **Nuance Vocalizer 5.5**.
+
+Ten błąd może wystąpić, gdy nie ma zainstalowanego głosu albo licencja nie
+została zaimportowana lub jest nieważna. Sprawdź:
+
+1. Czy masz zainstalowany i włączony co najmniej jeden dodatek z głosem
+   Vocalizer Automotive. Sam sterownik nie zawiera głosów.
+2. Czy została zaimportowana Twoja ważna licencja. W razie potrzeby użyj
+   **Vocalizer Automotive > Wprowadź licencję** w menu NVDA i wskaż swój plik.
+
+Po uzupełnieniu głosu lub licencji uruchom ponownie NVDA i ponownie wybierz
+**Nuance Vocalizer 5.5**. Jeśli błąd nadal występuje, dołącz dokładny komunikat
+i odpowiednie wpisy z logu NVDA do zgłoszenia.
+
+### Syntezator wczytuje się, ale nie mówi
+
+Jeśli NVDA przyjmuje wybór syntezatora bez komunikatu o błędzie, lecz nie
+słychać mowy, sprawdź głośność NVDA, głośność i wyciszenie w mikserze Windows
+oraz urządzenie wyjściowe wybrane w ustawieniach NVDA. Upewnij się też, że
+słuchawki lub głośniki są podłączone do właściwego wyjścia.
 
 ### Głos nie zmienia się wraz z językiem
 
